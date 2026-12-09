@@ -711,6 +711,10 @@
             location: FH Hagenberg
             date: 2026-11-23
             link: "https://fhlug.at/2026/11/waiting-for-godot-is-over/"
+        -   name: "fhLUG: Christmas Lightning Talks"
+            location: FH Hagenberg
+            date: 2026-12-16
+            link: "https://fhlug.at/2026/12/christmas-lights/"
 -   id: rubyconf_at
     name: "RUBY CONF AT"
     events:
