@@ -278,9 +278,9 @@
     name: ".NET Stammtisch Linz"
     events:
         -   name: ".NET Stammtisch Linz"
-            location: "TGW"
-            date: 2026-11-18
-            link: https://www.meetup.com/net-stammtisch-linz/events/317130107/
+            location: "Dynatrace Linz HQ"
+            date: 2027-01-13
+            link: https://www.meetup.com/net-stammtisch-linz/events/317844830/
 -   id: linz-ai
     name: "Linz.AI"
     events:
