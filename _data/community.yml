@@ -484,6 +484,14 @@
             location: "Dynatrace Linz HQ"
             date: 2026-11-25
             link: https://cloudnativelinz.at/events/meetup/november-2026-save-the-date/
+        -   name: "Cloud Native Linz - February 2027 Edition"
+            location: "TGW Logistics Group, Marchtrenk"
+            date: 2027-02-17
+            link: https://cloudnativelinz.at/events/meetup/february-2027-edition/
+        -   name: "Cloud Native Linz - March 2027 Edition"
+            location: "ENGEL, Schwertberg"
+            date: 2027-03-31
+            link: https://cloudnativelinz.at/events/meetup/march-2027-edition/
 -   id: agile-tour
     name: "Agile Tour"
     events:
